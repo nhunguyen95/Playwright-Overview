@@ -14,5 +14,5 @@ test('Delete book successfully', async ({ loginPage, profilePage, bookStoreApiCl
     await profilePage.deleteBook(bookTitle);
     await profilePage.verifyBookNotDisplayed(bookTitle);
 
-    await page.waitForTimeout(2000);
+    // await page.waitForTimeout(2000);
 });
